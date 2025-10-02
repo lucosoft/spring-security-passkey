@@ -1,0 +1,14 @@
+com\passkey\domain\PasskeyCredential$PasskeyCredentialBuilder.class
+com\passkey\domain\PasskeyUser.class
+com\passkey\config\SecurityConfiguration.class
+com\passkey\repository\DbPublicKeyCredentialUserEntityRepository.class
+com\passkey\domain\PasskeyUser$PasskeyUserBuilder.class
+com\passkey\PassKeyApplication.class
+com\passkey\domain\PasskeyCredential.class
+META-INF\spring-configuration-metadata.json
+com\passkey\repository\PasskeyCredentialRepository.class
+com\passkey\web\HomeController.class
+com\passkey\config\SecurityConfiguration$WebAuthNProperties.class
+com\passkey\repository\PasskeyUserRepository.class
+com\passkey\repository\DbUserCredentialRepository.class
+com\passkey\config\SwaggerConfig.class

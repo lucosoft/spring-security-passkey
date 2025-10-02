@@ -1,0 +1,27 @@
+{
+  "groups": [
+    {
+      "name": "spring.security.webauthn",
+      "type": "com.passkey.config.SecurityConfiguration$WebAuthNProperties",
+      "sourceType": "com.passkey.config.SecurityConfiguration$WebAuthNProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "spring.security.webauthn.allowed-origins",
+      "type": "java.util.Set<java.lang.String>",
+      "sourceType": "com.passkey.config.SecurityConfiguration$WebAuthNProperties"
+    },
+    {
+      "name": "spring.security.webauthn.rp-id",
+      "type": "java.lang.String",
+      "sourceType": "com.passkey.config.SecurityConfiguration$WebAuthNProperties"
+    },
+    {
+      "name": "spring.security.webauthn.rp-name",
+      "type": "java.lang.String",
+      "sourceType": "com.passkey.config.SecurityConfiguration$WebAuthNProperties"
+    }
+  ],
+  "hints": []
+}
